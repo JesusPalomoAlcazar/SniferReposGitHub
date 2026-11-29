@@ -1,5 +1,5 @@
 {
-  "keepalive": "2026-11-26T14:19:11+00:00",
+  "keepalive": "2026-11-29T18:43:48+00:00",
   "repos": {
     "JesusPalomoAlcazar/CleanGuard-releases": {
       "v1.1.0/CleanGuard.exe": 5,
@@ -10,6 +10,9 @@
     "JesusPalomoAlcazar/SpaceCalculator-releases": {
       "v1.0.1/SpaceCalculator.exe": 2,
       "v1.0.0/SpaceCalculator.exe": 2
+    },
+    "JesusPalomoAlcazar/DownloaderJP-releases": {
+      "v1.0.0/DownloaderJP.exe": 2
     }
   }
 }

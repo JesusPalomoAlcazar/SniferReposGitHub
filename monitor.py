@@ -75,7 +75,8 @@ def main():
             actual = contadores(repo)
         except Exception as e:  # un repo caído no debe parar al resto
             print(f"[ERROR] {repo}: {e}")
-            nuevo[repo] = anterior.get(repo, {})
+            if repo in anterior:  # si es nuevo no se guarda, para que siga contando como nuevo
+                nuevo[repo] = anterior[repo]
             errores += 1
             continue
 
